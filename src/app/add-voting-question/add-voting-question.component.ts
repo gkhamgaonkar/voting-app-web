@@ -1,15 +1,10 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-add-voting-question',
+  standalone: true,
+  imports: [],
   templateUrl: './add-voting-question.component.html',
-  styleUrls: ['./add-voting-question.component.scss']
+  styleUrl: './add-voting-question.component.scss'
 })
-export class AddVotingQuestionComponent implements OnInit {
-
-  constructor() { }
-
-  ngOnInit(): void {
-  }
-
-}
+export class AddVotingQuestionComponent {}
