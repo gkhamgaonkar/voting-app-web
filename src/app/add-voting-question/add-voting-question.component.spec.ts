@@ -8,12 +8,9 @@ describe('AddVotingQuestionComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ AddVotingQuestionComponent ]
-    })
-    .compileComponents();
-  });
+      imports: [AddVotingQuestionComponent]
+    }).compileComponents();
 
-  beforeEach(() => {
     fixture = TestBed.createComponent(AddVotingQuestionComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
